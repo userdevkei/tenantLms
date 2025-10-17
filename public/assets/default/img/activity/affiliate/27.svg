@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="none" stroke="#1cc88a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32 12L8 24l24 12 24-12-24-12z"/>
+  <path d="M8 24v12l24 12 24-12V24"/>
+  <path d="M20 36v12"/>
+  <path d="M44 36v12"/>
+</svg>
